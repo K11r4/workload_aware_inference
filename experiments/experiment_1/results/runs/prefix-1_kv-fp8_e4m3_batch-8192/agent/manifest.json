@@ -1,0 +1,42 @@
+{
+  "settings": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "concurrency": 16,
+    "max_queue": 512,
+    "window_s": 5,
+    "ide_p95_slo_ms": 1000,
+    "max_failure_rate": 0.02,
+    "min_agent_steps_per_min": 2,
+    "agent_limits": [
+      1,
+      2,
+      4,
+      8,
+      12
+    ],
+    "initial_agent_limit": 4,
+    "max_changes": 12,
+    "headroom": 0.7,
+    "min_ide_samples": 10,
+    "stable_windows": 2,
+    "agent_max_wait_s": 5,
+    "seed": 42
+  },
+  "policy": "fixed",
+  "backend_id": "a398efd05a453bbc",
+  "mode": "stream",
+  "requests_in_trace": 56,
+  "duration_s": 15.0,
+  "started_at": 1796483261.5925977,
+  "finished_at": 1796483279.2996862,
+  "warmup_s": 0.24945952463895082,
+  "trace_sha256": "df7b53bb8d68042f2bbcb2443f26ec90ada8796de4e450a0b5cbdc6be657a757",
+  "seed_history_sha256": null,
+  "initial_metrics": {
+    "kv_cache_usage": 0.0,
+    "backend_running": 0.0,
+    "backend_waiting": 0.0,
+    "prefix_hit_rate": null
+  },
+  "prompt_semantics": "deterministic length/prefix replay unless a request explicitly provides text"
+}

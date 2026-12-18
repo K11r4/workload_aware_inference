@@ -1,0 +1,2 @@
+# The trace checksums cover the original LF-terminated JSONL bytes.
+*.jsonl text eol=lf

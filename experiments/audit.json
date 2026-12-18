@@ -1,0 +1,10 @@
+{
+  "completed_runs": 34,
+  "completed_calibration_configs": 8,
+  "request_failures": 0,
+  "unfinished_requests": 0,
+  "identical_dynamic_trace": true,
+  "identical_seed_history": true,
+  "backend_idle_at_dynamic_start": true,
+  "reservation_released": true
+}

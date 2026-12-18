@@ -1,0 +1,31 @@
+{
+  "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+  "expression_match_rate": 0.5,
+  "results": [
+    {
+      "id": "add",
+      "completion": "a + b",
+      "expression_match": true,
+      "syntax_valid": true
+    },
+    {
+      "id": "square",
+      "completion": "x * x",
+      "expression_match": true,
+      "syntax_valid": true
+    },
+    {
+      "id": "empty",
+      "completion": "0 == len(items)",
+      "expression_match": false,
+      "syntax_valid": true
+    },
+    {
+      "id": "first",
+      "completion": "0",
+      "expression_match": false,
+      "syntax_valid": true
+    }
+  ],
+  "scope": "four expression-completion checks; no functional benchmark claim"
+}

@@ -1,0 +1,1623 @@
+{
+  "selected": {
+    "engine": {
+      "prefix_caching": true,
+      "kv_cache_dtype": "auto",
+      "max_num_batched_tokens": 2048
+    },
+    "name": "prefix-1_kv-auto_batch-2048",
+    "backend_id": "9354c74eb7035ce4",
+    "profiles": {
+      "ide": {
+        "at_s": 15.021472906693816,
+        "duration_s": 15.021472906693816,
+        "arrivals": 49,
+        "completed": 49,
+        "ide_rps": 3.261997029476703,
+        "agent_rps": 0.0,
+        "mean_input_tokens": 512.0,
+        "mean_output_tokens": 16.0,
+        "ide_samples": 41,
+        "ide_p95_ms": 206.73459954559803,
+        "ide_queue_p95_ms": 2.228895202279091,
+        "ide_ttft_p95_ms": 37.24711388349533,
+        "failure_rate": 0.0,
+        "status_counts": {
+          "cancelled": 8,
+          "ok": 41
+        },
+        "active_sessions": 0,
+        "session_seconds": 0.0,
+        "agent_steps": 0,
+        "agent_steps_per_min_per_session": null,
+        "min_session_steps_per_min": null,
+        "output_tokens_per_s": 43.670817374218714,
+        "mixed_actions": false,
+        "ide_violation": false,
+        "progress_violation": false,
+        "ide_violation_window_fraction": 0.0,
+        "measured_windows": 3,
+        "ide_deadline_success_fraction": 1.0,
+        "failed_requests": 0,
+        "cancelled_requests": 8,
+        "unfinished_requests": 0,
+        "recovery_episodes": [],
+        "policy": "fixed",
+        "backend_id": "9354c74eb7035ce4",
+        "duration_requested_s": 15.0,
+        "warmup_s": 0.13428939133882523,
+        "action_changes": 0,
+        "safety_rollbacks": 0,
+        "skipped": {
+          "after_duration": 0,
+          "dependency_failed": 0
+        }
+      },
+      "agent": {
+        "at_s": 17.486503017134964,
+        "duration_s": 17.486503017134964,
+        "arrivals": 44,
+        "completed": 44,
+        "ide_rps": 0.0,
+        "agent_rps": 2.516226369382406,
+        "mean_input_tokens": 4096.0,
+        "mean_output_tokens": 128.0,
+        "ide_samples": 0,
+        "ide_p95_ms": null,
+        "ide_queue_p95_ms": null,
+        "ide_ttft_p95_ms": null,
+        "failure_rate": 0.0,
+        "status_counts": {
+          "ok": 44
+        },
+        "active_sessions": 8,
+        "session_seconds": 130.6159075256437,
+        "agent_steps": 44,
+        "agent_steps_per_min_per_session": 20.211933217105972,
+        "min_session_steps_per_min": 19.401634518563363,
+        "output_tokens_per_s": 322.076975280948,
+        "mixed_actions": false,
+        "ide_violation": false,
+        "progress_violation": false,
+        "ide_violation_window_fraction": null,
+        "measured_windows": 0,
+        "ide_deadline_success_fraction": null,
+        "failed_requests": 0,
+        "cancelled_requests": 0,
+        "unfinished_requests": 0,
+        "recovery_episodes": [],
+        "policy": "fixed",
+        "backend_id": "9354c74eb7035ce4",
+        "duration_requested_s": 15.0,
+        "warmup_s": 0.2410612776875496,
+        "action_changes": 0,
+        "safety_rollbacks": 0,
+        "skipped": {
+          "after_duration": 12,
+          "dependency_failed": 0
+        }
+      },
+      "mixed": {
+        "at_s": 17.01619430631399,
+        "duration_s": 17.01619430631399,
+        "arrivals": 93,
+        "completed": 93,
+        "ide_rps": 2.8796098068660494,
+        "agent_rps": 2.5857720714715544,
+        "mean_input_tokens": 1238.7096774193549,
+        "mean_output_tokens": 68.98924731182795,
+        "ide_samples": 41,
+        "ide_p95_ms": 252.82097700983286,
+        "ide_queue_p95_ms": 1.6965549439191818,
+        "ide_ttft_p95_ms": 58.725628070533276,
+        "failure_rate": 0.0,
+        "status_counts": {
+          "cancelled": 8,
+          "ok": 85
+        },
+        "active_sessions": 8,
+        "session_seconds": 126.8671487942338,
+        "agent_steps": 44,
+        "agent_steps_per_min_per_session": 20.80916947445413,
+        "min_session_steps_per_min": 19.99922420610347,
+        "output_tokens_per_s": 369.5303360321167,
+        "mixed_actions": false,
+        "ide_violation": false,
+        "progress_violation": false,
+        "ide_violation_window_fraction": 0.0,
+        "measured_windows": 3,
+        "ide_deadline_success_fraction": 1.0,
+        "failed_requests": 0,
+        "cancelled_requests": 8,
+        "unfinished_requests": 0,
+        "recovery_episodes": [],
+        "policy": "fixed",
+        "backend_id": "9354c74eb7035ce4",
+        "duration_requested_s": 15.0,
+        "warmup_s": 0.25683844927698374,
+        "action_changes": 0,
+        "safety_rollbacks": 0,
+        "skipped": {
+          "after_duration": 12,
+          "dependency_failed": 0
+        }
+      }
+    },
+    "quality": {
+      "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+      "expression_match_rate": 0.5,
+      "results": [
+        {
+          "id": "add",
+          "completion": "a + b",
+          "expression_match": true,
+          "syntax_valid": true
+        },
+        {
+          "id": "square",
+          "completion": "x * x",
+          "expression_match": true,
+          "syntax_valid": true
+        },
+        {
+          "id": "empty",
+          "completion": "0 == len(items)",
+          "expression_match": false,
+          "syntax_valid": true
+        },
+        {
+          "id": "first",
+          "completion": "0",
+          "expression_match": false,
+          "syntax_valid": true
+        }
+      ],
+      "scope": "four expression-completion checks; no functional benchmark claim"
+    },
+    "restart_to_ready_s": 42.87499228026718
+  },
+  "calibration": [
+    {
+      "engine": {
+        "prefix_caching": false,
+        "kv_cache_dtype": "auto",
+        "max_num_batched_tokens": 2048
+      },
+      "name": "prefix-0_kv-auto_batch-2048",
+      "backend_id": "554f5c5939a47a82",
+      "profiles": {
+        "ide": {
+          "at_s": 15.025658195838332,
+          "duration_s": 15.025658195838332,
+          "arrivals": 49,
+          "completed": 49,
+          "ide_rps": 3.2610884236386775,
+          "agent_rps": 0.0,
+          "mean_input_tokens": 512.0,
+          "mean_output_tokens": 16.0,
+          "ide_samples": 41,
+          "ide_p95_ms": 212.4674692749977,
+          "ide_queue_p95_ms": 1.8917545676231384,
+          "ide_ttft_p95_ms": 48.28912205994129,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 41
+          },
+          "active_sessions": 0,
+          "session_seconds": 0.0,
+          "agent_steps": 0,
+          "agent_steps_per_min_per_session": null,
+          "min_session_steps_per_min": null,
+          "output_tokens_per_s": 43.658653181774945,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "554f5c5939a47a82",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.18049925100058317,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 0,
+            "dependency_failed": 0
+          }
+        },
+        "agent": {
+          "at_s": 18.085979668423533,
+          "duration_s": 18.085979668423533,
+          "arrivals": 36,
+          "completed": 36,
+          "ide_rps": 0.0,
+          "agent_rps": 1.9904921193101144,
+          "mean_input_tokens": 4096.0,
+          "mean_output_tokens": 128.0,
+          "ide_samples": 0,
+          "ide_p95_ms": null,
+          "ide_queue_p95_ms": null,
+          "ide_ttft_p95_ms": null,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "ok": 36
+          },
+          "active_sessions": 8,
+          "session_seconds": 134.04346697218716,
+          "agent_steps": 36,
+          "agent_steps_per_min_per_session": 16.114175862432603,
+          "min_session_steps_per_min": 15.28486057369023,
+          "output_tokens_per_s": 254.78299127169464,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": null,
+          "measured_windows": 0,
+          "ide_deadline_success_fraction": null,
+          "failed_requests": 0,
+          "cancelled_requests": 0,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "554f5c5939a47a82",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.23490633722394705,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 20,
+            "dependency_failed": 0
+          }
+        },
+        "mixed": {
+          "at_s": 17.49890368618071,
+          "duration_s": 17.49890368618071,
+          "arrivals": 89,
+          "completed": 89,
+          "ide_rps": 2.800175421200611,
+          "agent_rps": 2.2858574866943764,
+          "mean_input_tokens": 1202.3370786516855,
+          "mean_output_tokens": 66.33707865168539,
+          "ide_samples": 41,
+          "ide_p95_ms": 488.82858734577894,
+          "ide_queue_p95_ms": 1.667102798819542,
+          "ide_ttft_p95_ms": 86.36120520532131,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 81
+          },
+          "active_sessions": 8,
+          "session_seconds": 130.38805478718132,
+          "agent_steps": 40,
+          "agent_steps_per_min_per_session": 18.406594100335855,
+          "min_session_steps_per_min": 17.684236487462385,
+          "output_tokens_per_s": 330.07782107866797,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "554f5c5939a47a82",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.25814390648156404,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 16,
+            "dependency_failed": 0
+          }
+        }
+      },
+      "quality": {
+        "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+        "expression_match_rate": 0.5,
+        "results": [
+          {
+            "id": "add",
+            "completion": "a + b",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "square",
+            "completion": "x * x",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "empty",
+            "completion": "0 == len(items)",
+            "expression_match": false,
+            "syntax_valid": true
+          },
+          {
+            "id": "first",
+            "completion": "0",
+            "expression_match": false,
+            "syntax_valid": true
+          }
+        ],
+        "scope": "four expression-completion checks; no functional benchmark claim"
+      },
+      "restart_to_ready_s": 65.02864535618573
+    },
+    {
+      "engine": {
+        "prefix_caching": false,
+        "kv_cache_dtype": "auto",
+        "max_num_batched_tokens": 8192
+      },
+      "name": "prefix-0_kv-auto_batch-8192",
+      "backend_id": "2c846770b1c34c9b",
+      "profiles": {
+        "ide": {
+          "at_s": 15.022399678826332,
+          "duration_s": 15.022399678826332,
+          "arrivals": 49,
+          "completed": 49,
+          "ide_rps": 3.2617957881299207,
+          "agent_rps": 0.0,
+          "mean_input_tokens": 512.0,
+          "mean_output_tokens": 16.0,
+          "ide_samples": 41,
+          "ide_p95_ms": 222.76603430509567,
+          "ide_queue_p95_ms": 2.066963352262974,
+          "ide_ttft_p95_ms": 53.289697505533695,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 41
+          },
+          "active_sessions": 0,
+          "session_seconds": 0.0,
+          "agent_steps": 0,
+          "agent_steps_per_min_per_session": null,
+          "min_session_steps_per_min": null,
+          "output_tokens_per_s": 43.66812320435159,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "2c846770b1c34c9b",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.1302744522690773,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 0,
+            "dependency_failed": 0
+          }
+        },
+        "agent": {
+          "at_s": 18.02951834909618,
+          "duration_s": 18.02951834909618,
+          "arrivals": 36,
+          "completed": 36,
+          "ide_rps": 0.0,
+          "agent_rps": 1.996725553226145,
+          "mean_input_tokens": 4096.0,
+          "mean_output_tokens": 128.0,
+          "ide_samples": 0,
+          "ide_p95_ms": null,
+          "ide_queue_p95_ms": null,
+          "ide_ttft_p95_ms": null,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "ok": 36
+          },
+          "active_sessions": 8,
+          "session_seconds": 133.56312534306198,
+          "agent_steps": 36,
+          "agent_steps_per_min_per_session": 16.17212830601229,
+          "min_session_steps_per_min": 15.390492301690532,
+          "output_tokens_per_s": 255.58087081294656,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": null,
+          "measured_windows": 0,
+          "ide_deadline_success_fraction": null,
+          "failed_requests": 0,
+          "cancelled_requests": 0,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "2c846770b1c34c9b",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.24578991439193487,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 20,
+            "dependency_failed": 0
+          }
+        },
+        "mixed": {
+          "at_s": 17.472279493696988,
+          "duration_s": 17.472279493696988,
+          "arrivals": 89,
+          "completed": 89,
+          "ide_rps": 2.8044423177683506,
+          "agent_rps": 2.2893406675660004,
+          "mean_input_tokens": 1202.3370786516855,
+          "mean_output_tokens": 66.33707865168539,
+          "ide_samples": 41,
+          "ide_p95_ms": 492.921756580472,
+          "ide_queue_p95_ms": 1.5001166611909866,
+          "ide_ttft_p95_ms": 99.41962081938982,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 81
+          },
+          "active_sessions": 8,
+          "session_seconds": 130.1336312936619,
+          "agent_steps": 40,
+          "agent_steps_per_min_per_session": 18.44258072368792,
+          "min_session_steps_per_min": 17.71284521828782,
+          "output_tokens_per_s": 330.58079239653046,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "2c846770b1c34c9b",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.26039705984294415,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 16,
+            "dependency_failed": 0
+          }
+        }
+      },
+      "quality": {
+        "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+        "expression_match_rate": 0.5,
+        "results": [
+          {
+            "id": "add",
+            "completion": "a + b",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "square",
+            "completion": "x * x",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "empty",
+            "completion": "0 == len(items)",
+            "expression_match": false,
+            "syntax_valid": true
+          },
+          {
+            "id": "first",
+            "completion": "0",
+            "expression_match": false,
+            "syntax_valid": true
+          }
+        ],
+        "scope": "four expression-completion checks; no functional benchmark claim"
+      },
+      "restart_to_ready_s": 44.95907007437199
+    },
+    {
+      "engine": {
+        "prefix_caching": false,
+        "kv_cache_dtype": "fp8_e4m3",
+        "max_num_batched_tokens": 2048
+      },
+      "name": "prefix-0_kv-fp8_e4m3_batch-2048",
+      "backend_id": "59b54648b0579c55",
+      "profiles": {
+        "ide": {
+          "at_s": 15.019766982644796,
+          "duration_s": 15.019766982644796,
+          "arrivals": 49,
+          "completed": 49,
+          "ide_rps": 3.262367522520093,
+          "agent_rps": 0.0,
+          "mean_input_tokens": 512.0,
+          "mean_output_tokens": 16.0,
+          "ide_samples": 41,
+          "ide_p95_ms": 228.42695284634829,
+          "ide_queue_p95_ms": 1.9416892901062965,
+          "ide_ttft_p95_ms": 51.92909575998783,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 41
+          },
+          "active_sessions": 0,
+          "session_seconds": 0.0,
+          "agent_steps": 0,
+          "agent_steps_per_min_per_session": null,
+          "min_session_steps_per_min": null,
+          "output_tokens_per_s": 43.675777444350636,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "59b54648b0579c55",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.13178038783371449,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 0,
+            "dependency_failed": 0
+          }
+        },
+        "agent": {
+          "at_s": 18.079175318591297,
+          "duration_s": 18.079175318591297,
+          "arrivals": 36,
+          "completed": 36,
+          "ide_rps": 0.0,
+          "agent_rps": 1.9912412687862064,
+          "mean_input_tokens": 4096.0,
+          "mean_output_tokens": 128.0,
+          "ide_samples": 0,
+          "ide_p95_ms": null,
+          "ide_queue_p95_ms": null,
+          "ide_ttft_p95_ms": null,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "ok": 36
+          },
+          "active_sessions": 8,
+          "session_seconds": 134.0265256939456,
+          "agent_steps": 36,
+          "agent_steps_per_min_per_session": 16.11621273338412,
+          "min_session_steps_per_min": 15.294910681280996,
+          "output_tokens_per_s": 254.87888240463442,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": null,
+          "measured_windows": 0,
+          "ide_deadline_success_fraction": null,
+          "failed_requests": 0,
+          "cancelled_requests": 0,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "59b54648b0579c55",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.24095056112855673,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 20,
+            "dependency_failed": 0
+          }
+        },
+        "mixed": {
+          "at_s": 17.809101194143295,
+          "duration_s": 17.809101194143295,
+          "arrivals": 89,
+          "completed": 89,
+          "ide_rps": 2.7514021884559874,
+          "agent_rps": 2.246042602821214,
+          "mean_input_tokens": 1202.3370786516855,
+          "mean_output_tokens": 66.33707865168539,
+          "ide_samples": 41,
+          "ide_p95_ms": 470.81638034433126,
+          "ide_queue_p95_ms": 1.8021687865257263,
+          "ide_ttft_p95_ms": 72.54581246525049,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 81
+          },
+          "active_sessions": 8,
+          "session_seconds": 132.74710588902235,
+          "agent_steps": 40,
+          "agent_steps_per_min_per_session": 18.07949020000797,
+          "min_session_steps_per_min": 17.36909233058222,
+          "output_tokens_per_s": 324.3285518473833,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "59b54648b0579c55",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.26618286222219467,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 16,
+            "dependency_failed": 0
+          }
+        }
+      },
+      "quality": {
+        "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+        "expression_match_rate": 0.25,
+        "results": [
+          {
+            "id": "add",
+            "completion": "# This line is not used",
+            "expression_match": false,
+            "syntax_valid": false
+          },
+          {
+            "id": "square",
+            "completion": "x * x",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "empty",
+            "completion": "# 1_empty",
+            "expression_match": false,
+            "syntax_valid": false
+          },
+          {
+            "id": "first",
+            "completion": "0",
+            "expression_match": false,
+            "syntax_valid": true
+          }
+        ],
+        "scope": "four expression-completion checks; no functional benchmark claim"
+      },
+      "restart_to_ready_s": 93.00089006125927
+    },
+    {
+      "engine": {
+        "prefix_caching": false,
+        "kv_cache_dtype": "fp8_e4m3",
+        "max_num_batched_tokens": 8192
+      },
+      "name": "prefix-0_kv-fp8_e4m3_batch-8192",
+      "backend_id": "3531643c4e55a55c",
+      "profiles": {
+        "ide": {
+          "at_s": 15.020957530476153,
+          "duration_s": 15.020957530476153,
+          "arrivals": 49,
+          "completed": 49,
+          "ide_rps": 3.2621089501507123,
+          "agent_rps": 0.0,
+          "mean_input_tokens": 512.0,
+          "mean_output_tokens": 16.0,
+          "ide_samples": 41,
+          "ide_p95_ms": 226.1022087186575,
+          "ide_queue_p95_ms": 2.0648641511797905,
+          "ide_ttft_p95_ms": 58.62216092646122,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 41
+          },
+          "active_sessions": 0,
+          "session_seconds": 0.0,
+          "agent_steps": 0,
+          "agent_steps_per_min_per_session": null,
+          "min_session_steps_per_min": null,
+          "output_tokens_per_s": 43.67231574079321,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "3531643c4e55a55c",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.1345006050541997,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 0,
+            "dependency_failed": 0
+          }
+        },
+        "agent": {
+          "at_s": 17.974275776185095,
+          "duration_s": 17.974275776185095,
+          "arrivals": 36,
+          "completed": 36,
+          "ide_rps": 0.0,
+          "agent_rps": 2.002862337724782,
+          "mean_input_tokens": 4096.0,
+          "mean_output_tokens": 128.0,
+          "ide_samples": 0,
+          "ide_p95_ms": null,
+          "ide_queue_p95_ms": null,
+          "ide_ttft_p95_ms": null,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "ok": 36
+          },
+          "active_sessions": 8,
+          "session_seconds": 133.1708582583815,
+          "agent_steps": 36,
+          "agent_steps_per_min_per_session": 16.2197648062695,
+          "min_session_steps_per_min": 15.430144760314235,
+          "output_tokens_per_s": 256.3663792287721,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": null,
+          "measured_windows": 0,
+          "ide_deadline_success_fraction": null,
+          "failed_requests": 0,
+          "cancelled_requests": 0,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "3531643c4e55a55c",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.24931659828871489,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 20,
+            "dependency_failed": 0
+          }
+        },
+        "mixed": {
+          "at_s": 17.648333524353802,
+          "duration_s": 17.648333524353802,
+          "arrivals": 89,
+          "completed": 89,
+          "ide_rps": 2.776466114060146,
+          "agent_rps": 2.26650295025318,
+          "mean_input_tokens": 1202.3370786516855,
+          "mean_output_tokens": 66.33707865168539,
+          "ide_samples": 41,
+          "ide_p95_ms": 494.9626047164202,
+          "ide_queue_p95_ms": 1.1537466198205948,
+          "ide_ttft_p95_ms": 96.15154657512903,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 81
+          },
+          "active_sessions": 8,
+          "session_seconds": 131.6058695204556,
+          "agent_steps": 40,
+          "agent_steps_per_min_per_session": 18.236268707050076,
+          "min_session_steps_per_min": 17.499631151279324,
+          "output_tokens_per_s": 327.28302601655923,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "3531643c4e55a55c",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.26552245393395424,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 16,
+            "dependency_failed": 0
+          }
+        }
+      },
+      "quality": {
+        "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+        "expression_match_rate": 0.25,
+        "results": [
+          {
+            "id": "add",
+            "completion": "# This line is not used",
+            "expression_match": false,
+            "syntax_valid": false
+          },
+          {
+            "id": "square",
+            "completion": "x * x",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "empty",
+            "completion": "# 1_empty",
+            "expression_match": false,
+            "syntax_valid": false
+          },
+          {
+            "id": "first",
+            "completion": "0",
+            "expression_match": false,
+            "syntax_valid": true
+          }
+        ],
+        "scope": "four expression-completion checks; no functional benchmark claim"
+      },
+      "restart_to_ready_s": 50.8703088760376
+    },
+    {
+      "engine": {
+        "prefix_caching": true,
+        "kv_cache_dtype": "auto",
+        "max_num_batched_tokens": 2048
+      },
+      "name": "prefix-1_kv-auto_batch-2048",
+      "backend_id": "9354c74eb7035ce4",
+      "profiles": {
+        "ide": {
+          "at_s": 15.021472906693816,
+          "duration_s": 15.021472906693816,
+          "arrivals": 49,
+          "completed": 49,
+          "ide_rps": 3.261997029476703,
+          "agent_rps": 0.0,
+          "mean_input_tokens": 512.0,
+          "mean_output_tokens": 16.0,
+          "ide_samples": 41,
+          "ide_p95_ms": 206.73459954559803,
+          "ide_queue_p95_ms": 2.228895202279091,
+          "ide_ttft_p95_ms": 37.24711388349533,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 41
+          },
+          "active_sessions": 0,
+          "session_seconds": 0.0,
+          "agent_steps": 0,
+          "agent_steps_per_min_per_session": null,
+          "min_session_steps_per_min": null,
+          "output_tokens_per_s": 43.670817374218714,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "9354c74eb7035ce4",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.13428939133882523,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 0,
+            "dependency_failed": 0
+          }
+        },
+        "agent": {
+          "at_s": 17.486503017134964,
+          "duration_s": 17.486503017134964,
+          "arrivals": 44,
+          "completed": 44,
+          "ide_rps": 0.0,
+          "agent_rps": 2.516226369382406,
+          "mean_input_tokens": 4096.0,
+          "mean_output_tokens": 128.0,
+          "ide_samples": 0,
+          "ide_p95_ms": null,
+          "ide_queue_p95_ms": null,
+          "ide_ttft_p95_ms": null,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "ok": 44
+          },
+          "active_sessions": 8,
+          "session_seconds": 130.6159075256437,
+          "agent_steps": 44,
+          "agent_steps_per_min_per_session": 20.211933217105972,
+          "min_session_steps_per_min": 19.401634518563363,
+          "output_tokens_per_s": 322.076975280948,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": null,
+          "measured_windows": 0,
+          "ide_deadline_success_fraction": null,
+          "failed_requests": 0,
+          "cancelled_requests": 0,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "9354c74eb7035ce4",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.2410612776875496,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 12,
+            "dependency_failed": 0
+          }
+        },
+        "mixed": {
+          "at_s": 17.01619430631399,
+          "duration_s": 17.01619430631399,
+          "arrivals": 93,
+          "completed": 93,
+          "ide_rps": 2.8796098068660494,
+          "agent_rps": 2.5857720714715544,
+          "mean_input_tokens": 1238.7096774193549,
+          "mean_output_tokens": 68.98924731182795,
+          "ide_samples": 41,
+          "ide_p95_ms": 252.82097700983286,
+          "ide_queue_p95_ms": 1.6965549439191818,
+          "ide_ttft_p95_ms": 58.725628070533276,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 85
+          },
+          "active_sessions": 8,
+          "session_seconds": 126.8671487942338,
+          "agent_steps": 44,
+          "agent_steps_per_min_per_session": 20.80916947445413,
+          "min_session_steps_per_min": 19.99922420610347,
+          "output_tokens_per_s": 369.5303360321167,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "9354c74eb7035ce4",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.25683844927698374,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 12,
+            "dependency_failed": 0
+          }
+        }
+      },
+      "quality": {
+        "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+        "expression_match_rate": 0.5,
+        "results": [
+          {
+            "id": "add",
+            "completion": "a + b",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "square",
+            "completion": "x * x",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "empty",
+            "completion": "0 == len(items)",
+            "expression_match": false,
+            "syntax_valid": true
+          },
+          {
+            "id": "first",
+            "completion": "0",
+            "expression_match": false,
+            "syntax_valid": true
+          }
+        ],
+        "scope": "four expression-completion checks; no functional benchmark claim"
+      },
+      "restart_to_ready_s": 42.87499228026718
+    },
+    {
+      "engine": {
+        "prefix_caching": true,
+        "kv_cache_dtype": "auto",
+        "max_num_batched_tokens": 8192
+      },
+      "name": "prefix-1_kv-auto_batch-8192",
+      "backend_id": "40edf5ad24243b0f",
+      "profiles": {
+        "ide": {
+          "at_s": 15.021058316342533,
+          "duration_s": 15.021058316342533,
+          "arrivals": 49,
+          "completed": 49,
+          "ide_rps": 3.262087062579954,
+          "agent_rps": 0.0,
+          "mean_input_tokens": 512.0,
+          "mean_output_tokens": 16.0,
+          "ide_samples": 41,
+          "ide_p95_ms": 207.10347034037113,
+          "ide_queue_p95_ms": 2.3072324693202972,
+          "ide_ttft_p95_ms": 38.390534929931164,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 41
+          },
+          "active_sessions": 0,
+          "session_seconds": 0.0,
+          "agent_steps": 0,
+          "agent_steps_per_min_per_session": null,
+          "min_session_steps_per_min": null,
+          "output_tokens_per_s": 43.672022715356114,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "40edf5ad24243b0f",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.1325020156800747,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 0,
+            "dependency_failed": 0
+          }
+        },
+        "agent": {
+          "at_s": 17.455430512316525,
+          "duration_s": 17.455430512316525,
+          "arrivals": 44,
+          "completed": 44,
+          "ide_rps": 0.0,
+          "agent_rps": 2.520705517343366,
+          "mean_input_tokens": 4096.0,
+          "mean_output_tokens": 128.0,
+          "ide_samples": 0,
+          "ide_p95_ms": null,
+          "ide_queue_p95_ms": null,
+          "ide_ttft_p95_ms": null,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "ok": 44
+          },
+          "active_sessions": 8,
+          "session_seconds": 130.27269693650305,
+          "agent_steps": 44,
+          "agent_steps_per_min_per_session": 20.26518266745316,
+          "min_session_steps_per_min": 19.462335153649658,
+          "output_tokens_per_s": 322.65030621995083,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": null,
+          "measured_windows": 0,
+          "ide_deadline_success_fraction": null,
+          "failed_requests": 0,
+          "cancelled_requests": 0,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "40edf5ad24243b0f",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.24508910067379475,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 12,
+            "dependency_failed": 0
+          }
+        },
+        "mixed": {
+          "at_s": 17.03420649562031,
+          "duration_s": 17.03420649562031,
+          "arrivals": 93,
+          "completed": 93,
+          "ide_rps": 2.8765648703741182,
+          "agent_rps": 2.5830378427849223,
+          "mean_input_tokens": 1238.7096774193549,
+          "mean_output_tokens": 68.98924731182795,
+          "ide_samples": 41,
+          "ide_p95_ms": 259.2296777293086,
+          "ide_queue_p95_ms": 1.7288187518715858,
+          "ide_ttft_p95_ms": 77.79108081012964,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 85
+          },
+          "active_sessions": 8,
+          "session_seconds": 127.14122774172574,
+          "agent_steps": 44,
+          "agent_steps_per_min_per_session": 20.764311049149903,
+          "min_session_steps_per_min": 19.959951681178378,
+          "output_tokens_per_s": 369.13958989617254,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "40edf5ad24243b0f",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.2631633747369051,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 12,
+            "dependency_failed": 0
+          }
+        }
+      },
+      "quality": {
+        "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+        "expression_match_rate": 0.5,
+        "results": [
+          {
+            "id": "add",
+            "completion": "a + b",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "square",
+            "completion": "x * x",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "empty",
+            "completion": "0 == len(items)",
+            "expression_match": false,
+            "syntax_valid": true
+          },
+          {
+            "id": "first",
+            "completion": "0",
+            "expression_match": false,
+            "syntax_valid": true
+          }
+        ],
+        "scope": "four expression-completion checks; no functional benchmark claim"
+      },
+      "restart_to_ready_s": 42.826972026377916
+    },
+    {
+      "engine": {
+        "prefix_caching": true,
+        "kv_cache_dtype": "fp8_e4m3",
+        "max_num_batched_tokens": 2048
+      },
+      "name": "prefix-1_kv-fp8_e4m3_batch-2048",
+      "backend_id": "bd32ffaf8744a1c1",
+      "profiles": {
+        "ide": {
+          "at_s": 15.021202544681728,
+          "duration_s": 15.021202544681728,
+          "arrivals": 49,
+          "completed": 49,
+          "ide_rps": 3.262055741159585,
+          "agent_rps": 0.0,
+          "mean_input_tokens": 512.0,
+          "mean_output_tokens": 16.0,
+          "ide_samples": 41,
+          "ide_p95_ms": 216.63239132612944,
+          "ide_queue_p95_ms": 2.0440854132175446,
+          "ide_ttft_p95_ms": 54.06339466571808,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 41
+          },
+          "active_sessions": 0,
+          "session_seconds": 0.0,
+          "agent_steps": 0,
+          "agent_steps_per_min_per_session": null,
+          "min_session_steps_per_min": null,
+          "output_tokens_per_s": 43.67160339185077,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "bd32ffaf8744a1c1",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.13321656454354525,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 0,
+            "dependency_failed": 0
+          }
+        },
+        "agent": {
+          "at_s": 17.440739452838898,
+          "duration_s": 17.440739452838898,
+          "arrivals": 44,
+          "completed": 44,
+          "ide_rps": 0.0,
+          "agent_rps": 2.5228288123321483,
+          "mean_input_tokens": 4096.0,
+          "mean_output_tokens": 128.0,
+          "ide_samples": 0,
+          "ide_p95_ms": null,
+          "ide_queue_p95_ms": null,
+          "ide_ttft_p95_ms": null,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "ok": 44
+          },
+          "active_sessions": 8,
+          "session_seconds": 130.2162239504978,
+          "agent_steps": 44,
+          "agent_steps_per_min_per_session": 20.27397139855327,
+          "min_session_steps_per_min": 19.482684570866567,
+          "output_tokens_per_s": 322.922087978515,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": null,
+          "measured_windows": 0,
+          "ide_deadline_success_fraction": null,
+          "failed_requests": 0,
+          "cancelled_requests": 0,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "bd32ffaf8744a1c1",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.24230725597590208,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 12,
+            "dependency_failed": 0
+          }
+        },
+        "mixed": {
+          "at_s": 17.26716942805797,
+          "duration_s": 17.26716942805797,
+          "arrivals": 93,
+          "completed": 93,
+          "ide_rps": 2.837755209627952,
+          "agent_rps": 2.5481883515026507,
+          "mean_input_tokens": 1238.7096774193549,
+          "mean_output_tokens": 68.98924731182795,
+          "ide_samples": 41,
+          "ide_p95_ms": 265.2710173279047,
+          "ide_queue_p95_ms": 2.1350588649511337,
+          "ide_ttft_p95_ms": 56.32164143025875,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 85
+          },
+          "active_sessions": 8,
+          "session_seconds": 128.94820274598897,
+          "agent_steps": 44,
+          "agent_steps_per_min_per_session": 20.47333691963473,
+          "min_session_steps_per_min": 19.669368701642114,
+          "output_tokens_per_s": 364.1592807783788,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "bd32ffaf8744a1c1",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.2656736019998789,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 12,
+            "dependency_failed": 0
+          }
+        }
+      },
+      "quality": {
+        "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+        "expression_match_rate": 0.25,
+        "results": [
+          {
+            "id": "add",
+            "completion": "# This line is not used",
+            "expression_match": false,
+            "syntax_valid": false
+          },
+          {
+            "id": "square",
+            "completion": "x * x",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "empty",
+            "completion": "# 1_empty",
+            "expression_match": false,
+            "syntax_valid": false
+          },
+          {
+            "id": "first",
+            "completion": "0",
+            "expression_match": false,
+            "syntax_valid": true
+          }
+        ],
+        "scope": "four expression-completion checks; no functional benchmark claim"
+      },
+      "restart_to_ready_s": 44.852307501249015
+    },
+    {
+      "engine": {
+        "prefix_caching": true,
+        "kv_cache_dtype": "fp8_e4m3",
+        "max_num_batched_tokens": 8192
+      },
+      "name": "prefix-1_kv-fp8_e4m3_batch-8192",
+      "backend_id": "a398efd05a453bbc",
+      "profiles": {
+        "ide": {
+          "at_s": 15.028419757261872,
+          "duration_s": 15.028419757261872,
+          "arrivals": 49,
+          "completed": 49,
+          "ide_rps": 3.260489179264689,
+          "agent_rps": 0.0,
+          "mean_input_tokens": 512.0,
+          "mean_output_tokens": 16.0,
+          "ide_samples": 41,
+          "ide_p95_ms": 220.54203040897846,
+          "ide_queue_p95_ms": 2.298900857567787,
+          "ide_ttft_p95_ms": 54.340907372534275,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 41
+          },
+          "active_sessions": 0,
+          "session_seconds": 0.0,
+          "agent_steps": 0,
+          "agent_steps_per_min_per_session": null,
+          "min_session_steps_per_min": null,
+          "output_tokens_per_s": 43.65063064484971,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "a398efd05a453bbc",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.13689503446221352,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 0,
+            "dependency_failed": 0
+          }
+        },
+        "agent": {
+          "at_s": 17.421300368383527,
+          "duration_s": 17.421300368383527,
+          "arrivals": 44,
+          "completed": 44,
+          "ide_rps": 0.0,
+          "agent_rps": 2.525643842284698,
+          "mean_input_tokens": 4096.0,
+          "mean_output_tokens": 128.0,
+          "ide_samples": 0,
+          "ide_p95_ms": null,
+          "ide_queue_p95_ms": null,
+          "ide_ttft_p95_ms": null,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "ok": 44
+          },
+          "active_sessions": 8,
+          "session_seconds": 130.2367152441293,
+          "agent_steps": 44,
+          "agent_steps_per_min_per_session": 20.270781515422193,
+          "min_session_steps_per_min": 19.46891275721555,
+          "output_tokens_per_s": 323.28241181244135,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": null,
+          "measured_windows": 0,
+          "ide_deadline_success_fraction": null,
+          "failed_requests": 0,
+          "cancelled_requests": 0,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "a398efd05a453bbc",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.24945952463895082,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 12,
+            "dependency_failed": 0
+          }
+        },
+        "mixed": {
+          "at_s": 17.32919611595571,
+          "duration_s": 17.32919611595571,
+          "arrivals": 93,
+          "completed": 93,
+          "ide_rps": 2.8275979838951484,
+          "agent_rps": 2.539067577375235,
+          "mean_input_tokens": 1238.7096774193549,
+          "mean_output_tokens": 68.98924731182795,
+          "ide_samples": 41,
+          "ide_p95_ms": 274.14749655872583,
+          "ide_queue_p95_ms": 1.1972952634096146,
+          "ide_ttft_p95_ms": 65.6336909160018,
+          "failure_rate": 0.0,
+          "status_counts": {
+            "cancelled": 8,
+            "ok": 85
+          },
+          "active_sessions": 8,
+          "session_seconds": 129.48987017665058,
+          "agent_steps": 44,
+          "agent_steps_per_min_per_session": 20.387695164096634,
+          "min_session_steps_per_min": 19.59071479892789,
+          "output_tokens_per_s": 362.8558392394427,
+          "mixed_actions": false,
+          "ide_violation": false,
+          "progress_violation": false,
+          "ide_violation_window_fraction": 0.0,
+          "measured_windows": 3,
+          "ide_deadline_success_fraction": 1.0,
+          "failed_requests": 0,
+          "cancelled_requests": 8,
+          "unfinished_requests": 0,
+          "recovery_episodes": [],
+          "policy": "fixed",
+          "backend_id": "a398efd05a453bbc",
+          "duration_requested_s": 15.0,
+          "warmup_s": 0.2629833687096834,
+          "action_changes": 0,
+          "safety_rollbacks": 0,
+          "skipped": {
+            "after_duration": 12,
+            "dependency_failed": 0
+          }
+        }
+      },
+      "quality": {
+        "probe_sha256": "849fcb565b5f9ceaf727b84f977cf2e29bbcff58d04cfad9899991ba65d34e3b",
+        "expression_match_rate": 0.25,
+        "results": [
+          {
+            "id": "add",
+            "completion": "# This line is not used",
+            "expression_match": false,
+            "syntax_valid": false
+          },
+          {
+            "id": "square",
+            "completion": "x * x",
+            "expression_match": true,
+            "syntax_valid": true
+          },
+          {
+            "id": "empty",
+            "completion": "# 1_empty",
+            "expression_match": false,
+            "syntax_valid": false
+          },
+          {
+            "id": "first",
+            "completion": "0",
+            "expression_match": false,
+            "syntax_valid": true
+          }
+        ],
+        "scope": "four expression-completion checks; no functional benchmark claim"
+      },
+      "restart_to_ready_s": 44.82958419062197
+    }
+  ],
+  "failures": [],
+  "feasible": true,
+  "selected_before_dynamic_test": true,
+  "settings": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "concurrency": 16,
+    "max_queue": 512,
+    "window_s": 5,
+    "ide_p95_slo_ms": 1000,
+    "max_failure_rate": 0.02,
+    "min_agent_steps_per_min": 2,
+    "agent_limits": [
+      1,
+      2,
+      4,
+      8,
+      12
+    ],
+    "initial_agent_limit": 4,
+    "max_changes": 12,
+    "headroom": 0.7,
+    "min_ide_samples": 10,
+    "stable_windows": 2,
+    "agent_max_wait_s": 5,
+    "seed": 42
+  }
+}
